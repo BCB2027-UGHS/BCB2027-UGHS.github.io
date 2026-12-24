@@ -1,0 +1,115 @@
+/* Palette and type follow the ACM-BCB 2027 conference site. */
+:root {
+  --ink: #222; --muted: #596570; --title: #263f53;
+  --link: #176b95; --nav: #333; --nav-on: #202020; --nav-mark: #78b6d0;
+  --line: #d9dfe4; --wash: #f3f6f8; --orange: #a84f14;
+}
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; scroll-padding-top: 56px; }
+body { margin: 0; color: var(--ink); background: #fff; font: 16px/1.55 "Helvetica Neue", Helvetica, Arial, sans-serif; }
+img { max-width: 100%; height: auto; display: block; }
+a { color: var(--link); text-decoration: none; }
+a:hover { text-decoration: underline; }
+:focus-visible { outline: 3px solid #c86b00; outline-offset: 3px; }
+.wrap { max-width: 1220px; margin: 0 auto; padding: 0 24px; }
+.skip { position: absolute; left: -9999px; top: 7px; background: #fff; padding: 10px; z-index: 20; }
+.skip:focus { left: 10px; }
+
+h1, h2, h3 { line-height: 1.25; font-weight: 500; text-wrap: balance; }
+h1 { font-size: 29px; margin: 0 0 14px; }
+h2 { font-size: 25px; margin: 0 0 13px; }
+h3 { font-size: 20px; margin: 24px 0 9px; }
+p { margin: 0 0 15px; }
+ul { padding-left: 22px; margin: 10px 0 18px; }
+li { margin: 7px 0; }
+.lead { font-size: 17px; line-height: 1.6; }
+.small { font-size: 13px; color: var(--muted); margin-top: 9px; }
+.eyebrow { font-size: 12px; font-weight: 600; letter-spacing: .06em; text-transform: uppercase; color: #5d7080; margin: 0 0 8px; }
+.actions { display: flex; flex-wrap: wrap; gap: 12px 24px; margin: 22px 0; font-weight: 600; }
+.btn { display: inline-block; background: var(--link); color: #fff; padding: 9px 16px; border-radius: 2px; font-weight: 600; font-size: 14px; }
+.btn:hover { background: #0e557b; text-decoration: none; }
+
+/* Undecided information */
+.tba { color: var(--orange); font-weight: 600; white-space: nowrap; }
+
+/* Header */
+.masthead { padding: 16px 0; }
+.masthead .wrap { display: flex; align-items: center; gap: 40px; }
+.logo { flex: 0 0 280px; }
+.mast-title { font-size: 21px; line-height: 1.35; font-weight: 500; color: var(--title); margin: 0 0 6px; }
+.mast-meta { font-weight: 600; margin: 0; }
+.nav { background: var(--nav); position: sticky; top: 0; z-index: 10; }
+.menu { display: flex; }
+.menu a { color: #fff; font-size: 14px; padding: 12px 13px; white-space: nowrap; }
+.menu a:first-child { margin-left: -13px; }
+.menu a.on { background: var(--nav-on); box-shadow: inset 0 -3px 0 var(--nav-mark); }
+.menu-btn { display: none; width: 100%; text-align: left; color: #fff; background: none; border: 0; padding: 12px 0; font: 600 14px/1.55 inherit; font-family: inherit; cursor: pointer; }
+.menu-btn::after { content: " ▾"; color: #ccc; }
+.hero img { width: 100%; min-height: 130px; object-fit: cover; }
+
+/* Layout */
+.home-grid { display: grid; grid-template-columns: minmax(0, 1fr) 460px; gap: 38px; padding: 24px 0 14px; }
+.rule { border-top: 1px solid var(--line); padding: 27px 0; }
+.rule > p, .rule > ul:not(.topics, .chairs) { max-width: 80ch; }
+.cols3 { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 32px; }
+.cols2 { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 40px; }
+.cols3 h3 { margin-top: 0; }
+.topics { columns: 3; column-gap: 40px; }
+.topics li { break-inside: avoid; margin-top: 0; }
+
+table { width: 100%; border-collapse: collapse; font-size: 15px; }
+th, td { text-align: left; vertical-align: top; padding: 10px 12px; border-bottom: 1px solid var(--line); }
+thead th { background: var(--wash); font-size: 13px; font-weight: 600; }
+tbody th { font-weight: 500; }
+.dates thead th { background: #eee; }
+.dates td { white-space: nowrap; }
+.due { font-weight: 700; }
+.portal { display: flex; flex-wrap: wrap; gap: 14px 56px; background: var(--wash); padding: 18px 22px; }
+.portal p { margin: 0; }
+
+figure { margin: 24px 0 0; }
+figure img { width: 100%; }
+figcaption { font-size: 12px; color: var(--muted); margin-top: 7px; }
+
+/* Co-chairs */
+.chairs { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 20px 32px; list-style: none; padding: 0; margin: 20px 0 28px; text-align: center; }
+.chairs li { margin: 0; font-size: 14px; }
+.chairs li > strong, .chairs li > span, .chairs li > a { display: block; }
+.chairs strong { font-size: 16px; font-weight: 600; }
+.chairs li > span:not(.face) { color: var(--muted); margin: 4px 0; }
+.chairs li > .face { width: 150px; height: 150px; margin: 0 auto 12px; border-radius: 6px; overflow: hidden; background: var(--wash); display: grid; place-items: center; }
+.face::before { content: attr(data-initials); grid-area: 1/1; font-size: 34px; color: #8698a5; }
+.face img { grid-area: 1/1; width: 150px; height: 150px; object-fit: cover; }
+
+.sponsors { border-top: 1px solid var(--line); padding: 24px 0 28px; }
+.sponsors h2 { font-size: 20px; margin-bottom: 18px; }
+.sponsors p { display: flex; flex-wrap: wrap; align-items: center; gap: 24px 48px; margin: 0; }
+.foot { background: #f1f3f5; border-top: 1px solid #e1e6e9; padding: 24px 0; font-size: 13px; color: #53616b; }
+.foot .wrap { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 14px 20px; }
+.foot p { margin: 0; }
+.foot strong { color: #354856; }
+.foot-links { display: flex; flex-wrap: wrap; gap: 8px 20px; }
+
+@media (max-width: 1040px) {
+  .menu-btn { display: block; }
+  .menu { display: none; grid-template-columns: 1fr 1fr; gap: 0 18px; padding-bottom: 15px; }
+  .menu.open { display: grid; }
+  .menu a, .menu a:first-child { margin: 0; padding: 9px 0; }
+  .menu a.on { background: none; box-shadow: none; font-weight: 700; text-decoration: underline; text-underline-offset: 4px; }
+  .home-grid { grid-template-columns: 1fr; gap: 20px; }
+  .topics { columns: 2; }
+}
+@media (max-width: 760px) {
+  .masthead .wrap { flex-direction: column; align-items: flex-start; gap: 12px; }
+  .logo { flex: none; width: 210px; }
+  .mast-title { font-size: 17px; }
+  .mast-meta { font-size: 14px; }
+  .wrap { padding: 0 18px; }
+  .cols3, .cols2 { grid-template-columns: 1fr; gap: 0; }
+  .cols3 > div + div h3 { margin-top: 12px; }
+  .topics { columns: 1; }
+  .chairs { grid-template-columns: 1fr; gap: 28px; }
+  th, td { padding: 10px 6px; }
+  .dates td { white-space: normal; }
+}
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
