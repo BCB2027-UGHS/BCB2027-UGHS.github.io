@@ -1,8 +1,9 @@
-# ACM-BCB 2027 UGHS Symposium website
+# ACM-BCB 2027 UGHS Symposium
 
-Static site: `index.html`, `assets/style.css`, `assets/images/`. No build step.
+Official website of the Undergraduate and High School Symposium at ACM-BCB 2027.
 
-- Publish: push these files to the root of a GitHub Pages repository.
-- Undecided information: search `index.html` for `class="tba"` and replace each `<span>` with the final text.
-- Co-chair photos load from the same URLs as the BIBM 2026 UGHS site. Initials show if a photo fails to load.
-- Logo, banner and campus photo come from acm-bcb.org (campus photo courtesy of UMass Boston).
+August 10–13, 2027, UMass Boston, Boston, MA, USA
+
+https://bcb2027-ughs.github.io
+
+<img src="assets/images/qr-code.png" alt="QR code for the symposium website" width="200">
