@@ -77,9 +77,9 @@ figcaption { font-size: 12px; color: var(--muted); margin-top: 7px; }
 .chairs li > strong, .chairs li > span, .chairs li > a { display: block; }
 .chairs strong { font-size: 16px; font-weight: 600; }
 .chairs li > span:not(.face) { color: var(--muted); margin: 4px 0; }
-.chairs li > .face { width: 150px; height: 150px; margin: 0 auto 12px; border-radius: 6px; overflow: hidden; background: var(--wash); display: grid; place-items: center; }
+.chairs li > .face { width: 150px; height: 200px; margin: 0 auto 12px; border-radius: 6px; overflow: hidden; background: var(--wash); display: grid; place-items: center; }
 .face::before { content: attr(data-initials); grid-area: 1/1; font-size: 34px; color: #8698a5; }
-.face img { grid-area: 1/1; width: 150px; height: 150px; object-fit: cover; }
+.face img { grid-area: 1/1; width: 150px; height: 200px; object-fit: cover; }
 
 .sponsors { border-top: 1px solid var(--line); padding: 24px 0 28px; }
 .sponsors h2 { font-size: 20px; margin-bottom: 18px; }
